@@ -1,0 +1,7 @@
+# Nested app repositories — each is tracked as an independent git repo
+# and pushed to its own GitHub remote. cc-platform only tracks stack-level
+# governance (CLAUDE.md + .claude/rules/).
+photoshoot-calculator/
+
+# Claude Code session worktrees (ephemeral, per-session git checkouts)
+.claude/worktrees/
