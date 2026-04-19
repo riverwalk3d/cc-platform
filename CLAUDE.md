@@ -7,6 +7,11 @@ files in each app inherit from this — they extend, not override.
 - **Frontend:** React + Vite + TypeScript (strict) + Tailwind CSS + shadcn/ui
   + Lucide + TanStack Query + Zustand + Zod + react-hook-form
 - **Backend:** FastAPI + uv (Python 3.12+)
+- **Database:** Supabase — local via `supabase` CLI + Docker for dev,
+  Supabase Cloud for staging/prod. Same client/API across environments.
+  Apps adopt Supabase when they outgrow local file persistence
+  (JSON/Excel). Project topology (per-app vs shared+RLS) is a separate
+  architecture decision.
 - **Testing — frontend:** Vitest + React Testing Library +
   `@testing-library/user-event` + MSW v2 + jest-axe
 - **Testing — backend:** pytest + FastAPI TestClient
